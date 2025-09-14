@@ -1,1 +1,39 @@
 /* You can add global styles to this file, and also import other style files */
+/* Global Styles */
+
+// TODO: adjust, this is super basic model pulled from a template
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+h1,
+h2,
+h3 {
+  color: #5b0948; /* Plum Purple */
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #0056b3;
+  }
+}
