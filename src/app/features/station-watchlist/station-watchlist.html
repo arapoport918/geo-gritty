@@ -1,0 +1,30 @@
+<div class="d-flex flex-column gap-3 p-3">
+  <div>
+    <h2>Favourited Stations</h2>
+    <div class="d-flex align-items-center gap-2">
+      @for (station of favouritedStations(); track $index) {
+        <div class="d-flex align-items-center gap-2">
+          <i
+            class="fa-solid fa-heart"
+            style="color: red"
+            (click)="toggleFavourite(station.name)"
+          ></i>
+          <span>{{ station.name }}</span>
+        </div>
+      }
+    </div>
+  </div>
+  <div>
+    <h2>All Stations</h2>
+    @for (station of stations(); track $index) {
+      <div class="d-flex align-items-center gap-2">
+        <i
+          class="fa-solid fa-heart"
+          [style.color]="station.isFavourited ? 'red' : 'grey'"
+          (click)="toggleFavourite(station.name)"
+        ></i>
+        <span>{{ station.name }}</span>
+      </div>
+    }
+  </div>
+</div>
